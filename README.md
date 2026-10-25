@@ -116,6 +116,7 @@ Daily AI security insight — updated by JARVIS.
 <!-- RESEARCH-LOG-START -->
 | Date | Insight |
 |------|---------|
+| 2026-10-25 | Differential privacy in LLM training: ε=8 provides weak protection, ε=1 kills utility |
 | 2026-10-12 | Multi-agent coordination attacks: one compromised agent poisons shared context window |
 | 2026-10-04 | Membership inference: ~60% accuracy on LLMs for detecting if a record was in training data |
 | 2026-09-30 | Model inversion attacks can reconstruct training data — PII in fine-tune sets is a real threat |
