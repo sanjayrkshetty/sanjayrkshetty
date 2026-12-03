@@ -116,6 +116,7 @@ Daily AI security insight — updated by JARVIS.
 <!-- RESEARCH-LOG-START -->
 | Date | Insight |
 |------|---------|
+| 2026-12-03 | RLHF doesn't eliminate harmful behavior — it shifts distribution, doesn't hard-block |
 | 2026-11-14 | Zero-shot transfer of adversarial examples across architectures — architecture diversity ≠ safety |
 | 2026-10-29 | Jailbreak taxonomy: direct (DAN), indirect (data poisoning), multi-turn (erosion attacks) |
 | 2026-10-27 | Prompt injection remains #1 OWASP LLM risk — indirect injection via RAG sources is underdetected |
