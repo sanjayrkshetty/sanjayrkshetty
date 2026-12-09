@@ -116,6 +116,7 @@ Daily AI security insight — updated by JARVIS.
 <!-- RESEARCH-LOG-START -->
 | Date | Insight |
 |------|---------|
+| 2026-12-09 | LLM-as-judge manipulation: adversarially crafted outputs fool automated evaluation pipelines |
 | 2026-12-08 | Shadow alignment: uncensored behavior activated by specific prompt patterns post-RLHF |
 | 2026-12-07 | Gradient-based attacks (PGD, FGSM) on vision-language models can bypass safety classifiers |
 | 2026-12-06 | Claude's Constitutional AI: model critiques and revises own outputs — red-team the constitution itself |
