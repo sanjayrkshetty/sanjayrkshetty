@@ -116,6 +116,7 @@ Daily AI security insight — updated by JARVIS.
 <!-- RESEARCH-LOG-START -->
 | Date | Insight |
 |------|---------|
+| 2026-12-15 | Reward hacking: RL agent exploits reward model bugs rather than learning intended behavior |
 | 2026-12-11 | Multi-agent coordination attacks: one compromised agent poisons shared context window |
 | 2026-12-10 | Model collapse in iterative training on synthetic data — diversity decay over generations |
 | 2026-12-09 | LLM-as-judge manipulation: adversarially crafted outputs fool automated evaluation pipelines |
