@@ -116,6 +116,7 @@ Daily AI security insight — updated by JARVIS.
 <!-- RESEARCH-LOG-START -->
 | Date | Insight |
 |------|---------|
+| 2026-12-17 | Agentic AI risk: irreversible real-world actions need hard guardrails before execution |
 | 2026-12-16 | Agentic AI risk: irreversible real-world actions need hard guardrails before execution |
 | 2026-12-15 | Reward hacking: RL agent exploits reward model bugs rather than learning intended behavior |
 | 2026-12-11 | Multi-agent coordination attacks: one compromised agent poisons shared context window |
