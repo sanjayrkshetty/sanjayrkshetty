@@ -116,6 +116,7 @@ Daily AI security insight — updated by JARVIS.
 <!-- RESEARCH-LOG-START -->
 | Date | Insight |
 |------|---------|
+| 2026-12-23 | Multimodal attack surface: images can encode adversarial text instructions invisible to humans |
 | 2026-12-22 | Fine-tune attack: public fine-tuning APIs can be used to remove safety training |
 | 2026-12-17 | Agentic AI risk: irreversible real-world actions need hard guardrails before execution |
 | 2026-12-16 | Agentic AI risk: irreversible real-world actions need hard guardrails before execution |
