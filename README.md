@@ -116,6 +116,7 @@ Daily AI security insight — updated by JARVIS.
 <!-- RESEARCH-LOG-START -->
 | Date | Insight |
 |------|---------|
+| 2026-12-26 | Prompt injection remains #1 OWASP LLM risk — indirect injection via RAG sources is underdetected |
 | 2026-12-24 | Differential privacy in LLM training: ε=8 provides weak protection, ε=1 kills utility |
 | 2026-12-23 | Multimodal attack surface: images can encode adversarial text instructions invisible to humans |
 | 2026-12-22 | Fine-tune attack: public fine-tuning APIs can be used to remove safety training |
