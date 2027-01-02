@@ -116,6 +116,7 @@ Daily AI security insight — updated by JARVIS.
 <!-- RESEARCH-LOG-START -->
 | Date | Insight |
 |------|---------|
+| 2027-01-02 | Jailbreak taxonomy: direct (DAN), indirect (data poisoning), multi-turn (erosion attacks) |
 | 2026-12-30 | Adversarial suffixes (Zou et al., 2023) transfer across GPT-3.5/Claude — alignment is brittle |
 | 2026-12-29 | Model inversion attacks can reconstruct training data — PII in fine-tune sets is a real threat |
 | 2026-12-28 | Jailbreak taxonomy: direct (DAN), indirect (data poisoning), multi-turn (erosion attacks) |
